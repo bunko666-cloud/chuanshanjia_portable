@@ -1,0 +1,4 @@
+pg	mode	install	oracle_cases	oracle_pass	uninstall	result
+19	plain	ok	88	88	ok	PASS
+19	fs	ok	88	88	ok	PASS
+19	tle	ok	88	88	ok	PASS

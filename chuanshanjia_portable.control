@@ -1,0 +1,3 @@
+comment = 'chuanshanjia_portable: pure SQL/PL/pgSQL portable edition of chuanshanjia (JSONB array statistics, recursive jsonb_diff, deep merge, sanitization & flattening)'
+default_version = '0.1.0'
+relocatable = false
